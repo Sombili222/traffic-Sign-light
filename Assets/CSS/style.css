@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    padding: 20px;
+    border-radius: 150px;
+    margin-top: 0;
+    height: 400px;
+    width: 100px;
+
+}
+
+.circle{
+    position: relative;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(65,65,65);
+    padding: 20px;
+    border-radius: 50%;
+    margin: 50px;
+    
+}
+
+.circle.sign1{
+    background-color: red;
+    box-shadow: 0 0 60px 10px red;
+}
+
+.circle.sign2{
+    background-color: yellow;
+    box-shadow: 0 0 60px 10px yellow;
+}
+
+.circle.sign3{
+    background-color: green;
+    box-shadow: 0 0 60px 10px;
+}
